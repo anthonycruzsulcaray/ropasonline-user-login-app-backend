@@ -1,4 +1,4 @@
-module github.com/anthonycruzsulcaray/ropasonline-user-app-backend
+module github.com/anthonycruzsulcaray/ropasonline-user-login-app-backend
 
 go 1.23.0
 

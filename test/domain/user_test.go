@@ -4,7 +4,7 @@ import (
 	"strings"
 	"testing"
 
-	domainuser "github.com/anthonycruzsulcaray/ropasonline-user-app-backend/internal/domain/user"
+	domainuser "github.com/anthonycruzsulcaray/ropasonline-user-login-app-backend/internal/domain/user"
 )
 
 func TestNewNormalizesEmailAndCreatesUUID(t *testing.T) {

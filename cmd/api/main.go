@@ -15,11 +15,11 @@ import (
 	"github.com/gin-gonic/gin"
 	_ "github.com/go-sql-driver/mysql"
 
-	"github.com/anthonycruzsulcaray/ropasonline-user-app-backend/internal/application"
-	"github.com/anthonycruzsulcaray/ropasonline-user-app-backend/internal/infrastructure/cognito"
-	"github.com/anthonycruzsulcaray/ropasonline-user-app-backend/internal/infrastructure/config"
-	httpapi "github.com/anthonycruzsulcaray/ropasonline-user-app-backend/internal/infrastructure/http"
-	mysqladapter "github.com/anthonycruzsulcaray/ropasonline-user-app-backend/internal/infrastructure/persistence/mysql"
+	"github.com/anthonycruzsulcaray/ropasonline-user-login-app-backend/internal/application"
+	"github.com/anthonycruzsulcaray/ropasonline-user-login-app-backend/internal/infrastructure/cognito"
+	"github.com/anthonycruzsulcaray/ropasonline-user-login-app-backend/internal/infrastructure/config"
+	httpapi "github.com/anthonycruzsulcaray/ropasonline-user-login-app-backend/internal/infrastructure/http"
+	mysqladapter "github.com/anthonycruzsulcaray/ropasonline-user-login-app-backend/internal/infrastructure/persistence/mysql"
 )
 
 func main() {

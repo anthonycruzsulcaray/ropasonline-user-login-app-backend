@@ -12,8 +12,8 @@ import (
 
 	"github.com/gin-gonic/gin"
 
-	"github.com/anthonycruzsulcaray/ropasonline-user-app-backend/internal/application"
-	"github.com/anthonycruzsulcaray/ropasonline-user-app-backend/internal/infrastructure/http/dto"
+	"github.com/anthonycruzsulcaray/ropasonline-user-login-app-backend/internal/application"
+	"github.com/anthonycruzsulcaray/ropasonline-user-login-app-backend/internal/infrastructure/http/dto"
 )
 
 type authUseCase interface {

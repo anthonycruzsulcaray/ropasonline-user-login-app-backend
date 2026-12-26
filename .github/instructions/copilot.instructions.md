@@ -53,7 +53,7 @@ applyTo: "**"
 
 - Para cada cambio, añade o actualiza pruebas relevantes. Prioriza pruebas unitarias para reglas de dominio y casos de uso; usa pruebas de integración cuando se necesite verificar SQL, transacciones o comportamiento real de una base de datos.
 - Guarda los archivos de prueba `*_test.go` en la carpeta raíz `test/`, organizados por funcionalidad. Ejecuta las pruebas con `go test ./...`.
-- No afirmes que una prueba pasó si no la ejecutaste. Cuando sea posible, ejecuta al menos `go test ./...` desde el entorno WSL del proyecto y comunica cualquier limitación.
+- No afirmes que una prueba pasó si no la ejecutaste. Cuando sea posible, ejecuta al menos `go test ./...` desde Windows y comunica cualquier limitación.
 - Mantén los cambios enfocados. No reviertas modificaciones existentes ni edites archivos ajenos a la tarea.
 - Antes de una modificación amplia, resume brevemente el enfoque y sus supuestos. Si un requisito de negocio o una decisión de consistencia no está claro y afecta el diseño, pregunta antes de fijarlo.
 - Al terminar, resume qué cambió, qué pruebas ejecutaste y qué quedó pendiente; señala riesgos o decisiones que requieran confirmación.

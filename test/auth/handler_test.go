@@ -11,8 +11,8 @@ import (
 
 	"github.com/gin-gonic/gin"
 
-	"github.com/anthonycruzsulcaray/ropasonline-user-app-backend/internal/application"
-	httpapi "github.com/anthonycruzsulcaray/ropasonline-user-app-backend/internal/infrastructure/http"
+	"github.com/anthonycruzsulcaray/ropasonline-user-login-app-backend/internal/application"
+	httpapi "github.com/anthonycruzsulcaray/ropasonline-user-login-app-backend/internal/infrastructure/http"
 )
 
 type fakeAuth struct {

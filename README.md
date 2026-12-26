@@ -1,4 +1,4 @@
-# ropasonline-user-app-backend
+# ropasonline-user-login-app-backend
 
 API REST de autenticación para la tienda en línea, integrada con Amazon Cognito y MySQL.
 

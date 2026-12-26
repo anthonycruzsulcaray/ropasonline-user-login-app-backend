@@ -6,7 +6,7 @@ import (
 	"fmt"
 	"strings"
 
-	"github.com/anthonycruzsulcaray/ropasonline-user-app-backend/internal/domain/user"
+	"github.com/anthonycruzsulcaray/ropasonline-user-login-app-backend/internal/domain/user"
 	"github.com/google/uuid"
 )
 

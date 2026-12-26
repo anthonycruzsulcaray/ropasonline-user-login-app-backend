@@ -6,8 +6,8 @@ import (
 
 	sqlmock "github.com/DATA-DOG/go-sqlmock"
 
-	domainuser "github.com/anthonycruzsulcaray/ropasonline-user-app-backend/internal/domain/user"
-	mysqladapter "github.com/anthonycruzsulcaray/ropasonline-user-app-backend/internal/infrastructure/persistence/mysql"
+	domainuser "github.com/anthonycruzsulcaray/ropasonline-user-login-app-backend/internal/domain/user"
+	mysqladapter "github.com/anthonycruzsulcaray/ropasonline-user-login-app-backend/internal/infrastructure/persistence/mysql"
 )
 
 func TestCreateInsertsUserWithoutNameOrPasswordFields(t *testing.T) {

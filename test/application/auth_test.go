@@ -6,8 +6,8 @@ import (
 	"reflect"
 	"testing"
 
-	"github.com/anthonycruzsulcaray/ropasonline-user-app-backend/internal/application"
-	"github.com/anthonycruzsulcaray/ropasonline-user-app-backend/internal/domain/user"
+	"github.com/anthonycruzsulcaray/ropasonline-user-login-app-backend/internal/application"
+	"github.com/anthonycruzsulcaray/ropasonline-user-login-app-backend/internal/domain/user"
 )
 
 type fakeUserRepository struct {

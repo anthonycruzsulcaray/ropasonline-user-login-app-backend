@@ -5,7 +5,7 @@ import (
 	"path/filepath"
 	"testing"
 
-	"github.com/anthonycruzsulcaray/ropasonline-user-app-backend/internal/infrastructure/config"
+	"github.com/anthonycruzsulcaray/ropasonline-user-login-app-backend/internal/infrastructure/config"
 )
 
 func TestLoadDotEnvFromParentDirectory(t *testing.T) {

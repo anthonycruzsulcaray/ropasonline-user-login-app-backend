@@ -3,7 +3,7 @@ package application
 import (
 	"context"
 
-	"github.com/anthonycruzsulcaray/ropasonline-user-app-backend/internal/domain/user"
+	"github.com/anthonycruzsulcaray/ropasonline-user-login-app-backend/internal/domain/user"
 )
 
 type UserRepository interface {

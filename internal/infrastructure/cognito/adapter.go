@@ -14,7 +14,7 @@ import (
 	"github.com/aws/aws-sdk-go-v2/service/cognitoidentityprovider/types"
 	"github.com/aws/smithy-go"
 
-	"github.com/anthonycruzsulcaray/ropasonline-user-app-backend/internal/application"
+	"github.com/anthonycruzsulcaray/ropasonline-user-login-app-backend/internal/application"
 )
 
 type Adapter struct {
